@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Scanner App - Stakeholder Presentation</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .slide {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            padding: 40px;
+            min-height: 500px;
+            page-break-after: always;
+        }
+        
+        .slide h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .slide h2 {
+            color: #34495e;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        
+        .slide h3 {
+            color: #2980b9;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        
+        .slide p, .slide li {
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .slide ul {
+            padding-left: 30px;
+        }
+        
+        .highlight {
+            background: #f39c12;
+            color: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .feature-box {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 5px solid #3498db;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+        }
+        
+        .step {
+            text-align: center;
+            flex: 1;
+            margin: 0 10px;
+        }
+        
+        .step-number {
+            background: #3498db;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin: 0 auto 15px;
+        }
+        
+        .checkmark {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body { background: white; }
+            .slide { box-shadow: none; border: 1px solid #ddd; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title -->
+<div class="slide">
+    <h1>QR Scanner App</h1>
+    <div class="highlight">
+        Secure Product Authentication System
+    </div>
+    <p style="text-align: center; font-size: 1.5em; margin-top: 50px;">
+        Protecting Brands • Ensuring Authenticity • Building Trust
+    </p>
+    <p style="text-align: center; margin-top: 100px; color: #7f8c8d;">
+        Stakeholder Presentation
+    </p>
+</div>
+
+<!-- Slide 2: Problem Statement -->
+<div class="slide">
+    <h2>Current Challenges</h2>
+    <div class="feature-box">
+        <h3>Market Problems We're Solving:</h3>
+        <ul>
+            <li><strong>Counterfeit Products:</strong> Fake products damaging brand reputation</li>
+            <li><strong>Authentication Difficulty:</strong> No easy way to verify product authenticity</li>
+            <li><strong>No Tracking:</strong> Cannot monitor product distribution and usage</li>
+            <li><strong>Manual Processes:</strong> Slow and unreliable verification methods</li>
+            <li><strong>Consumer Trust:</strong> Customers unsure about product genuineness</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 3: Our Solution -->
+<div class="slide">
+    <h2>Our Solution</h2>
+    <div class="highlight">
+        QR Scanner App - Complete Authentication System
+    </div>
+    <div class="feature-box">
+        <ul>
+            <li><strong>Generate</strong> secure QR codes for products</li>
+            <li><strong>Scan & Verify</strong> product authenticity instantly</li>
+            <li><strong>Track</strong> when and where products are scanned</li>
+            <li><strong>Prevent</strong> counterfeiting with advanced security</li>
+            <li><strong>Build</strong> consumer confidence and brand trust</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 4: Key Features -->
+<div class="slide">
+    <h2>Key Features</h2>
+    <div style="display: flex; gap: 30px;">
+        <div class="feature-box" style="flex: 1;">
+            <h3>For Manufacturers:</h3>
+            <ul>
+                <li>Generate QR codes with product details</li>
+                <li>Track scan history and analytics</li>
+                <li>Secure encryption prevents duplication</li>
+                <li>Easy integration with existing processes</li>
+            </ul>
+        </div>
+        <div class="feature-box" style="flex: 1;">
+            <h3>For Consumers:</h3>
+            <ul>
+                <li>Instant product verification</li>
+                <li>View complete product information</li>
+                <li>Easy-to-use mobile app</li>
+                <li>Works on any smartphone</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: How It Works -->
+<div class="slide">
+    <h2>How It Works</h2>
+    <div class="highlight">Simple 3-Step Process</div>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <h3>Generate</h3>
+            <p>Manufacturer creates QR code with product details</p>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <h3>Apply</h3>
+            <p>QR code is printed on product packaging</p>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <h3>Verify</h3>
+            <p>Consumer scans QR code to verify authenticity</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Security Features -->
+<div class="slide">
+    <h2>Security Features</h2>
+    <div class="highlight">Multi-Layer Protection System</div>
+    <div class="feature-box">
+        <ul>
+            <li><strong>Encrypted QR Codes:</strong> Cannot be duplicated or forged</li>
+            <li><strong>Geographic Validation:</strong> Only works in authorized regions</li>
+            <li><strong>Time-Based Checks:</strong> Validates manufacturing and expiry dates</li>
+            <li><strong>Scan Tracking:</strong> Monitors usage patterns for anomalies</li>
+            <li><strong>Unique Identifiers:</strong> Each product has multiple unique IDs</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 7: Product Information -->
+<div class="slide">
+    <h2>Product Information Captured</h2>
+    <div class="feature-box">
+        <h3>Complete Product Details:</h3>
+        <ul>
+            <li><strong>Manufacturer:</strong> Company name and details</li>
+            <li><strong>Manufacturing Date:</strong> When product was made</li>
+            <li><strong>Expiry Date:</strong> Product validity period</li>
+            <li><strong>Production Facility:</strong> Where product was manufactured</li>
+            <li><strong>Unique Product ID:</strong> Primary and alternate identifiers</li>
+            <li><strong>Scan History:</strong> When and where scanned</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 8: Validation Rules -->
+<div class="slide">
+    <h2>Automatic Validation Checks</h2>
+    <div class="feature-box">
+        <h3>System Automatically Verifies:</h3>
+        <ul>
+            <li><span class="checkmark">✓</span> Product not expired</li>
+            <li><span class="checkmark">✓</span> Valid manufacturing date</li>
+            <li><span class="checkmark">✓</span> Scanned within authorized region</li>
+            <li><span class="checkmark">✓</span> QR code exists in secure database</li>
+            <li><span class="checkmark">✓</span> Location services enabled</li>
+            <li><span class="checkmark">✓</span> Scan attempt limits not exceeded</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 9: User Experience -->
+<div class="slide">
+    <h2>User Experience</h2>
+    <div style="display: flex; gap: 30px;">
+        <div class="feature-box" style="flex: 1;">
+            <h3>Manufacturer App:</h3>
+            <ul>
+                <li>Fill product details in simple form</li>
+                <li>Generate QR code instantly</li>
+                <li>Share QR code for printing</li>
+                <li>View analytics and reports</li>
+            </ul>
+        </div>
+        <div class="feature-box" style="flex: 1;">
+            <h3>Consumer App:</h3>
+            <ul>
+                <li>Point camera at QR code</li>
+                <li>Get instant verification results</li>
+                <li>View complete product information</li>
+                <li>Clear success/failure indicators</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 10: Technology Benefits -->
+<div class="slide">
+    <h2>Technology Benefits</h2>
+    <div class="highlight">Cloud-Based & Scalable Solution</div>
+    <div class="feature-box">
+        <ul>
+            <li><strong>Universal Access:</strong> Works on any smartphone</li>
+            <li><strong>Real-time Verification:</strong> Instant results</li>
+            <li><strong>Secure Cloud Storage:</strong> Data protected and backed up</li>
+            <li><strong>No Special Hardware:</strong> Uses existing devices</li>
+            <li><strong>Unlimited Scale:</strong> Handles millions of products</li>
+            <li><strong>Always Updated:</strong> Cloud-based system stays current</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 11: Business Impact -->
+<div class="slide">
+    <h2>Business Impact</h2>
+    <div class="highlight">Immediate & Measurable Benefits</div>
+    <div style="display: flex; gap: 20px;">
+        <div class="feature-box" style="flex: 1;">
+            <h3>Brand Protection:</h3>
+            <p>Prevent counterfeit products from damaging reputation</p>
+        </div>
+        <div class="feature-box" style="flex: 1;">
+            <h3>Consumer Trust:</h3>
+            <p>Instant authenticity verification builds confidence</p>
+        </div>
+    </div>
+    <div style="display: flex; gap: 20px;">
+        <div class="feature-box" style="flex: 1;">
+            <h3>Market Intelligence:</h3>
+            <p>Track product distribution and consumer behavior</p>
+        </div>
+        <div class="feature-box" style="flex: 1;">
+            <h3>Cost Effective:</h3>
+            <p>No expensive hardware or infrastructure required</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 12: Implementation -->
+<div class="slide">
+    <h2>Implementation Plan</h2>
+    <div class="highlight">Quick & Smooth Deployment</div>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <h3>Deploy Apps</h3>
+            <p>Mobile apps for Android & iOS</p>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <h3>Train Teams</h3>
+            <p>Manufacturer team training</p>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <h3>Go Live</h3>
+            <p>Begin QR code generation</p>
+        </div>
+        <div class="step">
+            <div class="step-number">4</div>
+            <h3>Scale</h3>
+            <p>Expand across regions</p>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 13: Success Metrics -->
+<div class="slide">
+    <h2>Success Metrics</h2>
+    <div class="highlight">Measurable Results & ROI</div>
+    <div class="feature-box">
+        <h3>Key Performance Indicators:</h3>
+        <ul>
+            <li><strong>QR Codes Generated:</strong> Number of products protected</li>
+            <li><strong>Verification Success Rate:</strong> System reliability</li>
+            <li><strong>Geographic Coverage:</strong> Distribution tracking</li>
+            <li><strong>Consumer Engagement:</strong> App usage and adoption</li>
+            <li><strong>Counterfeit Detection:</strong> Fraud prevention effectiveness</li>
+            <li><strong>Brand Trust Score:</strong> Consumer confidence improvement</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Slide 14: Next Steps -->
+<div class="slide">
+    <h2>Next Steps</h2>
+    <div class="highlight">Ready to Launch</div>
+    <div class="feature-box">
+        <h3>Implementation Timeline:</h3>
+        <ul>
+            <li><strong>Week 1-2:</strong> Deploy mobile applications</li>
+            <li><strong>Week 3:</strong> Train manufacturer teams</li>
+            <li><strong>Week 4:</strong> Begin QR code generation</li>
+            <li><strong>Month 2:</strong> Monitor and optimize system</li>
+            <li><strong>Month 3+:</strong> Scale across additional regions</li>
+        </ul>
+    </div>
+    <p style="text-align: center; font-size: 1.3em; margin-top: 30px;">
+        <strong>System is ready for immediate deployment!</strong>
+    </p>
+</div>
+
+<!-- Slide 15: Thank You -->
+<div class="slide">
+    <h1>Thank You</h1>
+    <div class="highlight">Questions & Discussion</div>
+    <div style="text-align: center; margin-top: 80px;">
+        <h3>Ready for Demo</h3>
+        <p style="font-size: 1.3em;">Live demonstration available</p>
+        <br>
+        <p style="color: #7f8c8d;">
+            Contact: Development Team<br>
+            Email: team@qrscanner.app<br>
+            Phone: +91-XXXX-XXXX
+        </p>
+    </div>
+</div>
+
+<script>
+    // Print functionality
+    function printPresentation() {
+        window.print();
+    }
+    
+    // Add print button
+    document.addEventListener('DOMContentLoaded', function() {
+        const printBtn = document.createElement('button');
+        printBtn.innerHTML = 'Print/Save as PDF';
+        printBtn.style.position = 'fixed';
+        printBtn.style.top = '20px';
+        printBtn.style.right = '20px';
+        printBtn.style.padding = '10px 20px';
+        printBtn.style.backgroundColor = '#3498db';
+        printBtn.style.color = 'white';
+        printBtn.style.border = 'none';
+        printBtn.style.borderRadius = '5px';
+        printBtn.style.cursor = 'pointer';
+        printBtn.style.zIndex = '1000';
+        printBtn.onclick = printPresentation;
+        document.body.appendChild(printBtn);
+    });
+</script>
+
+</body>
+</html>

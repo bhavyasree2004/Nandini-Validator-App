@@ -1,0 +1,9 @@
+{
+  "name": "qr-scanner-lambda",
+  "version": "1.0.0",
+  "description": "Lambda functions for QR Scanner App",
+  "dependencies": {
+    "aws-sdk": "^2.1691.0",
+    "uuid": "^9.0.1"
+  }
+}
